@@ -8,7 +8,7 @@ Built around small, composable, editable skills. Starting with core engineering 
 
 ```text
 skills/
-├── engineering/          # Software engineering workflows (10 skills)
+├── engineering/          # Software engineering workflows (11 skills)
 └── productivity/         # Cross-cutting workflow primitives (4 skills)
 scripts/
 ├── validate-skills.mjs   # Zero-dependency validator (frontmatter, parity, uniqueness)
@@ -26,6 +26,7 @@ Skills are grouped by invocation type:
 **User-invoked**
 - **[grill-with-docs](./skills/engineering/grill-with-docs/SKILL.md)** — Relentless design-tree interview that also updates `GLOSSARY.md` and ADRs inline.
 - **[improve-codebase-architecture](./skills/engineering/improve-codebase-architecture/SKILL.md)** — Survey a codebase for deep-module opportunities, generate a visual HTML report, and grill through the one you pick.
+- **[review-loop](./skills/engineering/review-loop/SKILL.md)** — Iterative cold code-review and fix loop with convergence guardrails, repeat-issue diagnosis, and a sign-off validation receipt.
 
 **Model-invoked**
 - **[code-review](./skills/engineering/code-review/SKILL.md)** — Two-axis review of changes since a fixed point (**Standards** + **Spec**), run in parallel subagents with fresh context windows.

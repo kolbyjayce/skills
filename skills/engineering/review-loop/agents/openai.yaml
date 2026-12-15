@@ -1,0 +1,5 @@
+interface:
+  display_name: "Review Loop"
+  short_description: "Iterate cold code reviews and fixes until sign-off"
+policy:
+  allow_implicit_invocation: false

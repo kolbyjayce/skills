@@ -6,6 +6,7 @@ Daily software engineering workflows.
 
 - **[grill-with-docs](./grill-with-docs/SKILL.md)** — Relentless design-tree interview that also updates `GLOSSARY.md` and ADRs inline.
 - **[improve-codebase-architecture](./improve-codebase-architecture/SKILL.md)** — Survey a codebase for deep-module opportunities, render a visual HTML report, and grill through the candidate you pick.
+- **[review-loop](./review-loop/SKILL.md)** — Iterative cold code-review and fix loop with convergence guardrails, repeat-issue diagnosis, and a sign-off validation receipt.
 
 ## Model-invoked
 
