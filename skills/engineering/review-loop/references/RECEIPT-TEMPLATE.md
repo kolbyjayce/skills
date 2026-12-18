@@ -11,12 +11,16 @@ Print this receipt in chat when `review-loop` finishes. Keep it concise so it ca
 - **Fixed point:** `<fixed-point>` (`<short-sha>`)
 - **Spec source:** `<issue/file path or "none">`
 - **Checks (post-final edit):** `<test/typecheck/lint commands — all green>`
+- **Coverage:** `<checked>/<total> prod files checked; <checked>/<total> rules checked; unchecked: none`
+
+### Rule List
+- `<invariant>` — checked (`tested: yes | n/a — <brief reason>`) *(or "None — trivial diff")*
 
 ### Review Rounds
-- **Round 1:** `<B1>` blocking, `<J1>` judgement calls — `<1-line summary of fixes>`
-- **Round 2:** `0` blocking, `<J2>` judgement calls — signed off
+- **Round 1** (`Standards, Spec, Correctness`): `<B1>` blocking, `<N1>` non-blocking — `<1-line summary of class fixes>`
+- **Round 2** (`Correctness, Spec`): `0` blocking (`0` missed earlier, `0` caused by fix), `<N2>` non-blocking — signed off
 
-### Waived Judgement Calls
+### Waived Non-Blocking Items
 - None *(or bullet list: `file:symbol` — `<smell/note>`: `<1-line rationale>`)*
 ```
 
@@ -25,21 +29,25 @@ Print this receipt in chat when `review-loop` finishes. Keep it concise so it ca
 ```markdown
 ## Validation Receipt
 
-- **Status:** HALTED on Round `<round> / <max_rounds>` — `<reason: max rounds | stagnation | oscillation | ambiguous spec | out-of-scope structural tension>`
+- **Status:** HALTED on Round `<round> / <max_rounds>` — `<reason: max rounds | stagnation | oscillation | ambiguous spec | out-of-scope structural tension | coverage gap>`
 - **Fixed point:** `<fixed-point>` (`<short-sha>`)
 - **Spec source:** `<issue/file path or "none">`
 - **Checks (current state):** `<pass/fail summary>`
+- **Coverage:** `<checked>/<total> prod files checked; unchecked: <list or none>`
+
+### Rule List
+- `<invariant>` — `<checked | unchecked>` (`tested: yes | no | n/a`)
 
 ### Unresolved Blocking Findings
-- `<axis>` — `<file/symbol>`: `<exact finding + quoted spec/standard line>`
+- `<axis>` [`<missed-earlier | caused-by-fix | round-1>`] — `<file/symbol>`: `<exact finding + rule/spec line>`
 
 ### What Was Tried
 - **Round 1:** `<summary>`
-- **Round 2:** `<summary>`
+- **Round 2:** `<summary + origin breakdown>`
 
-### Decision Needed From Human
-1. `<concrete question with recommended option>`
+### Decisions Needed From Human
+*(Pose via the `grilling` skill format: numbered frontier questions with recommended answers.)*
 
-### Waived Judgement Calls
+### Waived Non-Blocking Items
 - None *(or bullet list)*
 ```
