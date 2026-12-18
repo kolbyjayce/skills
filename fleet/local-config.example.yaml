@@ -1,0 +1,39 @@
+# Copy to fleet/local-config.yaml (gitignored) or to a path outside this repo.
+# Fill placeholders in the private copy only. Commit nothing but angle-bracket values.
+
+timezone: "<timezone>"
+
+product:
+  company: "<company>"
+  product: "<product>"
+  repo: "<repo>"
+  default_branch: main
+
+stores:
+  # notion, spreadsheet, or markdown
+  preference: "<store-preference>"
+  journeys_database_id: "<id>"
+  operator_signals_database_id: "<id>"
+  revenue_spreadsheet_id: "<id>"
+  meals_spreadsheet_id: "<id>"
+  grocery_store: "<store>"
+  grocery_pickup_label: "<pickup-location>"
+
+research:
+  competitor_inbox: "<research-inbox>"
+  communities: []
+
+secrets:
+  # Names only. Values stay in the harness secret store.
+  payments_webhook_secret_env: "<PAYMENTS_WEBHOOK_SECRET>"
+  inbound_email_secret_env: "<INBOUND_EMAIL_WEBHOOK_SECRET>"
+  cron_secret_env: "<CRON_SECRET>"
+  community_session_secret_name: "<COMMUNITY_SESSION>"
+
+unlocks:
+  # observation | unlocked
+  safe_patcher: observation
+  # drafts-only | send-on-ask
+  founder_voice: drafts-only
+  # training | trusted
+  founding_engineer: training

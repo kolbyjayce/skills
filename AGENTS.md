@@ -6,10 +6,15 @@ Provider-agnostic Agent Skills repository following the [Agent Skills](https://a
 
 Skills live in domain buckets under `skills/<domain>/<skill-name>/`:
 
-- `skills/engineering/` — software engineering workflows (active focus)
-- `skills/productivity/` — cross-cutting workflow primitives (usable across engineering, product, marketing, and operations)
+- `skills/engineering/` — software engineering workflows
+- `skills/product/` — product framing, journeys, research, and revenue
+- `skills/operations/` — fleet routing, bot design, voice, and routine audits
+- `skills/personal/` — personal workflows that stay siloed from company work
+- `skills/productivity/` — cross-cutting workflow primitives (usable across domains)
 
-Future domain buckets (`product/`, `marketing/`, `operations/`) follow the same layout.
+Future domain buckets (`marketing/`) follow the same layout.
+
+Composable bot manifests live in `bots/`. The rebuild guide and the private-config example live in `fleet/`. Those directories are not skills. `scripts/validate-skills.mjs` and `scripts/link-skills.sh` ignore them.
 
 Skill names must be **globally unique across all buckets** because agent harnesses install skills into a flat namespace (e.g., `~/.agents/skills/<skill-name>`).
 

@@ -1,0 +1,3 @@
+interface:
+  display_name: "Routine Healthcheck"
+  short_description: "Audit schedules for waste, quiet when clean"

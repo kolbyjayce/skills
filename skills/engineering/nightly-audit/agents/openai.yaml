@@ -1,0 +1,3 @@
+interface:
+  display_name: "Nightly Audit"
+  short_description: "Weeknight read-only audit, at most one fix PR"

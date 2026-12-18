@@ -1,0 +1,3 @@
+interface:
+  display_name: "Meal Planner"
+  short_description: "Weekly meals and a cart that stops before checkout"

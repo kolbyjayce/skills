@@ -1,0 +1,3 @@
+interface:
+  display_name: "Competitor Intelligence"
+  short_description: "Read-only competitor pulses and counterpositioning"
