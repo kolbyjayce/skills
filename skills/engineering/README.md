@@ -6,11 +6,11 @@ Daily software engineering workflows.
 
 - **[grill-with-docs](./grill-with-docs/SKILL.md)** — Relentless design-tree interview that also updates `GLOSSARY.md` and ADRs inline.
 - **[improve-codebase-architecture](./improve-codebase-architecture/SKILL.md)** — Survey a codebase for deep-module opportunities, render a visual HTML report, and grill through the candidate you pick.
-- **[review-loop](./review-loop/SKILL.md)** — Iterative cold code-review and fix loop with convergence guardrails, repeat-issue diagnosis, and a sign-off validation receipt.
+- **[review-loop](./review-loop/SKILL.md)** — Autonomous cold code-review and class-fix loop with invariant rule lists, coverage checks, finding-origin tracking, and a sign-off validation receipt.
 
 ## Model-invoked
 
-- **[code-review](./code-review/SKILL.md)** — Two-axis review of changes since a fixed point (Standards + Spec) in parallel fresh-context subagents.
+- **[code-review](./code-review/SKILL.md)** — Three-axis review of changes since a fixed point (Standards + Spec + Correctness) in parallel fresh-context subagents with coverage reports.
 - **[codebase-design](./codebase-design/SKILL.md)** — Shared vocabulary and principles for deep modules, seams, and testable interfaces.
 - **[diagnosing-bugs](./diagnosing-bugs/SKILL.md)** — Disciplined debugging loop: tight red repro -> minimize -> hypothesize -> instrument -> fix -> regression test.
 - **[domain-modeling](./domain-modeling/SKILL.md)** — Build and sharpen ubiquitous domain language in `GLOSSARY.md` and architectural decisions in `docs/adr/`.
