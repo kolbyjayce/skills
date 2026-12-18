@@ -1,0 +1,3 @@
+interface:
+  display_name: "Safe Patcher"
+  short_description: "Small known-safe fixes, observation mode by default"

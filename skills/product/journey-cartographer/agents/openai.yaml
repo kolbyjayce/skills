@@ -1,0 +1,3 @@
+interface:
+  display_name: "Journey Cartographer"
+  short_description: "Map journeys from draft to verified, money paths first"

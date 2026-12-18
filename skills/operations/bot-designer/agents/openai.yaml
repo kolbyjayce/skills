@@ -1,0 +1,3 @@
+interface:
+  display_name: "Bot Designer"
+  short_description: "Design tight single-job bots with explicit anti-jobs"

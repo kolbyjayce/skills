@@ -1,0 +1,3 @@
+interface:
+  display_name: "Community Signal Miner"
+  short_description: "Read-only community signals and a periodic digest"
