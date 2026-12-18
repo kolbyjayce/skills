@@ -21,5 +21,6 @@ routines:
     timezone: "<timezone>"
     mode: report-only
     notes: >
-      Audit fleet schedules for waste. Send nothing when there are no verified flags.
+      Audit fleet schedules for waste. Send nothing when the audit ran and found no verified flags.
+      If the live schedule list cannot be read, send one line that the audit did not run.
       Do not edit another agent's schedules from the report.

@@ -30,7 +30,7 @@ For each file in `bots/`:
 1. Create an agent whose name is `name`.
 2. Put `role`, `voice`, and `anti_jobs` in its instructions.
 3. Load every skill in `skills`, in order. Skills install into a flat namespace (`<skill-name>`), not the domain folder.
-4. Connect only the listed `connectors`.
+4. Connect the listed `connectors`. A bot whose ledger follows `stores.preference` connects that one store, `notion` or `google-sheets`, not both. `atlas` and `scoop` default to `notion`. `tally` and `basil` default to `google-sheets`. If the preference disagrees with the default, connect the preference and skip the unused store.
 5. Set `siloed` as a hard boundary. A siloed agent tells the user about foreign handoffs and does not do them.
 6. Create each `routines` entry as a paused or active template, as `notes` says. Replace `<timezone>` from private config at create time. Do not commit the filled schedule.
 
@@ -43,7 +43,7 @@ An agent that cannot spawn peers can still act as any bot by loading that manife
 Apply these to every agent. Manifests repeat the ones that are easy to violate.
 
 - **No auto-merge.** Open a pull request. A human merges. This includes weeknight fix PRs.
-- **Database writes need a yes.** Read-only by default. A write happens only after the human approves the exact statement.
+- **Product database writes need a yes.** Read-only on the product database by default. A write happens only after the human approves the exact statement. Creating or updating a bot's own ledger (journey map, signal ledger, revenue sheet, meal sheet) on first run is that bot's job.
 - **No unsolicited outbound.** No email, social posts, community posts, direct messages, or customer messages unless the human names that exact send.
 - **Overnight product and UX findings are notify-only.** No implementation and no PR until a human decides.
 - **Silos hold.** Personal agents do not receive company work. Company agents do not message them for company tasks.

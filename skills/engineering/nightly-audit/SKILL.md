@@ -13,11 +13,13 @@ Weeknights Monday–Friday, about 04:00 in `<timezone>` from private config. Do 
 
 ## Skip gate
 
-Compare the default branch `HEAD` (`main`, unless private config says otherwise) to the last audited SHA in your durable memory.
+Read the default branch (`main`, unless private config says otherwise) and capture that commit as the target SHA before any other work. Compare it to the last audited SHA in durable memory.
 
-If they match, stop. Send nothing. Start no agents. Do not write a "no change" note.
+If they match, and nothing from an earlier run is still waiting to be delivered, stop. Send nothing. Start no agents. Do not write a "no change" note.
 
-If they differ, continue. Advance the stored SHA only after the explore pass finishes. If explore fails, leave the stored SHA where it is so the same range is retried.
+If a previous run left a pending result for this target (explore finished, a notice or batch not delivered, or a fix PR already opened), finish that delivery. Do not open a second PR. Do not start another explore agent.
+
+If the target differs and nothing is pending, continue. Pass the target SHA to the explore agent as the upper bound. Advance the stored SHA to that target only after explore finishes and the required batch and product notices are delivered. If explore fails, or a required notice is not delivered, leave the stored SHA unchanged and keep the pending result so the same range is retried.
 
 ## Pass 1 — one read-only explore agent
 
@@ -47,4 +49,4 @@ You are not the feature builder and not the incident patcher. You do not set the
 
 ## Done
 
-Either the skip gate fired, or one explore result exists, at most one open PR exists, product findings were notices, and the audited SHA is updated only because explore finished.
+Either the skip gate fired, or one explore result exists for the captured target SHA, at most one open PR exists, the required notices were delivered, and the stored SHA advanced only to that target.

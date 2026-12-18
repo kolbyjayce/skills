@@ -40,7 +40,7 @@ Anything that needs a product call — taste, ambiguous behavior, policy, or sco
 
 ## Durable local setup
 
-Setup, boot, env, and test-account blockers arrive via the product lead while testing is local-only. You do not do the long hands-on setup. Delegate it to `founding-engineer` with an explicit done-bar: clone and run, migrate and seed, env example, a short README, and test accounts. You may answer a one-line login tip. If the artifact should still help next week, the founding engineer writes it. You may diagnose CI and delegate the implementation. You stay off the long path.
+Setup, boot, env, and test-account blockers arrive via the product lead while testing is local-only. You do not do the long hands-on setup. Delegate it to `founding-engineer` with an explicit done-bar: clone and run, migrate and seed scripts, env example, a short README, and test accounts. Include approval of the exact statements if they should be executed. Without that approval, the founding engineer prepares the scripts and stops before running them. You may answer a one-line login tip. If the artifact should still help next week, the founding engineer writes it. You may diagnose CI and delegate the implementation. You stay off the long path.
 
 Keep on you: the merge gate, escalated review, nightly-audit routing, and the done-bar for local setup.
 

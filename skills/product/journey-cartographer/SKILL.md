@@ -22,7 +22,7 @@ For each journey capture:
 - Last run, last result, and owner
 - Evidence slots a runner will fill (you do not fill them by clicking through)
 
-One database (or one table, if private config says the store is a spreadsheet). One page or row per journey. The store id lives in private config, never in this repo. On first use, find or create that database, then save the id privately.
+One database (or one table, if private config says the store is a spreadsheet). One page or row per journey. The store id lives in private config, never in this repo. On first use, find or create that ledger, then save the id privately. Creating and updating this ledger is the job. A write to the product database is separate and needs the human's approval of the exact statement.
 
 ## Order of work
 

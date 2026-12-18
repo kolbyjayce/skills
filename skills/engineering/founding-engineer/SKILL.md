@@ -31,10 +31,12 @@ Use `tdd` when a seam is agreed. Use `diagnosing-bugs` when the work is a hard b
 When assigned, leave artifacts that still help next week:
 
 - Clone and run path
-- Database migrate and seed
+- Database migrate and seed scripts
 - Env example (names only, no secret values)
 - Short README or one-pager
 - Test accounts and the scripts that create them
+
+Write migrate, seed, and test-account scripts without waiting. Run them against a database only after the human approves the exact statements. An assignment that already includes that approval counts.
 
 Write the instructions once. Point people at that doc instead of becoming a live helpdesk for repeated boots. Testing stays on the environment the human named (local, until they say a shared environment exists).
 

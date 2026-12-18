@@ -10,7 +10,7 @@ Scan the fleet's schedules for token and compute waste. Stay quiet when nothing 
 ## Inventory
 
 1. Prefer a live list of each agent's schedules. A folder of local agent files is not a complete inventory when schedules live on the host.
-2. If that live list is unavailable, say so plainly and only flag what you can verify (this agent's own schedules, plus durable memory you trust). Do not invent schedules.
+2. If that live list is unavailable, send one line that the audit did not run, plus only the flags you can verify from this agent's own schedules and durable memory you trust. Do not invent schedules. That line is the audit failing to run, not a waste flag.
 3. Do not edit another agent's schedules unless the user says to. The report is a proposal.
 
 ## What to flag
@@ -28,8 +28,10 @@ Scan the fleet's schedules for token and compute waste. Stay quiet when nothing 
 
 Short list only: agent, routine, flag, suggested fix. Do not create or change schedules from the report until the user picks one.
 
-A Monday check in `<timezone>` is a reasonable standing template for the router bot. Quiet when the list is empty.
+A Monday check in `<timezone>` is a reasonable standing template for the router bot.
 
 ## Done
 
-Either a verified flag list exists, or you ended with no message because nothing was verified.
+- The audit ran and a verified flag list exists: send the list.
+- The audit ran and nothing was verified: send nothing.
+- The live list could not be read: send the one line that the audit did not run, plus any flag you could verify.

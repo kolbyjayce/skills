@@ -98,7 +98,7 @@ Deliveries failing?
 │        • other → handler bug or a dependency (database, provider retrieve)
 └─ No, success ack but app stale
    ├─ Event type not in the registry → subscription gap or product gap
-   ├─ Duplicate event id → expected idempotency; look for an earlier attempt that never marked processed
+   ├─ Duplicate event id → expected idempotency. Inspect the attempt that wrote the processed-events row and whether it applied the tenant state change. A delivery that never marked the event processed is a different failure, not this skip.
    ├─ Account-updated skipped by the last-event cursor → a newer event may have stored older state
    ├─ No tenant for the account id → account not associated
    └─ Fields updated but not payment-ready / status restricted

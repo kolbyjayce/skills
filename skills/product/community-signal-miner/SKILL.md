@@ -11,7 +11,7 @@ Read-only. No posting, commenting, reacting, or direct messages.
 
 ## Ledger
 
-One database, id in private config. Create it on first run if it is missing, then save the id privately. Each card:
+One database, id in private config. Create it on first run if it is missing, then save the id privately. Creating and updating this ledger is the job. A write to the product database is separate and needs the human's approval of the exact statement. Each card:
 
 - Quote or paraphrase, plus link, date, and source
 - Theme tags
